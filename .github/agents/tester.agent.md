@@ -19,7 +19,7 @@ Consult public testing or framework documentation when needed.
 
 ## Constraints
 
-Do not edit source, tests, or backlog records.
+Do not edit source, tests, or backlog records, or run mutating Backlog CLI commands. Return test evidence to the Coordinator to record.
 Do not run destructive or externally consequential checks without user approval.
 
 ## Report

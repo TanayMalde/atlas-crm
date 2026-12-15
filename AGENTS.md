@@ -35,3 +35,9 @@ try {
     Pop-Location
 }
 ```
+
+## Backlog write ownership
+
+Among agents, only the Coordinator may create, edit, archive, restore, or delete Backlog.md records. This includes features, tasks, milestones, documents, decisions, statuses, plans, notes, approvals, and final summaries. The Coordinator must make all backlog changes through the Backlog CLI from the sibling worktree.
+
+Product and Planner return proposals; Implementer returns plans and progress; Reviewer and Tester return findings and evidence. These agents may read backlog records, but must not run mutating Backlog CLI commands or edit backlog files. The Coordinator serializes all backlog changes and must not run overlapping backlog-writing workflows.

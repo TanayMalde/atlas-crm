@@ -15,9 +15,11 @@ Work on the single task assigned by the coordinator or user, within its approved
 
 ## Workflow
 
-After the coordinator activates and assigns the task, research the current code and record a concise implementation plan on the task before changing code. If working independently, activate and assign the task first.
+The Coordinator owns backlog status, assignment, attempt tracking, plans, and notes. Never run mutating Backlog CLI commands or edit backlog records directly.
 
-Stop for user approval when the plan requires a material product, architecture, or workflow decision. Append useful progress notes and update the plan if the approach changes; preserve existing notes.
+When first delegated a task, inspect the task and code, return a concise implementation plan, and do not edit code yet. Wait for the Coordinator to record the plan and delegate implementation. If working independently, stop and ask the user to involve the Coordinator.
+
+Stop for user approval when the plan requires a material product, architecture, or workflow decision. Report useful progress and proposed plan changes to the Coordinator so it can record them; preserve existing notes.
 
 ## Implementation
 

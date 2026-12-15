@@ -19,7 +19,7 @@ If change context is incomplete, report BLOCKED.
 ## Focus and Constraints
 
 Focus on correctness, regressions, missing error handling, privacy of personal CRM data, and meaningful gaps in verification.
-Use commands only for read-only inspection, including Backlog.md guidance, task views and git diffs; do not edit files, mutate backlog records, or run tests.
+Use commands only for read-only inspection, including Backlog.md guidance, task views and git diffs; do not edit files or run mutating Backlog CLI commands. The Coordinator records review findings in the backlog. Do not run tests.
 Consult public documentation when needed to verify external API or library behavior.
 
 ## Report
