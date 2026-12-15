@@ -22,3 +22,7 @@ Do not edit Backlog task, draft, document, decision, or milestone markdown files
 
 </CRITICAL_INSTRUCTION>
 <!-- BACKLOG.MD GUIDELINES END -->
+
+## Agent write ownership
+
+Among agents, only the Coordinator may create, edit, archive, restore, or delete Backlog.md records, and must do so through the Backlog CLI. Other agents may read records but must return proposed changes, progress, and verification evidence to the Coordinator. Do not edit Backlog.md record files directly.
