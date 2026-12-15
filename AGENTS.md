@@ -22,3 +22,16 @@ Do not edit Backlog task, draft, document, decision, or milestone markdown files
 
 </CRITICAL_INSTRUCTION>
 <!-- BACKLOG.MD GUIDELINES END -->
+
+## Backlog worktree
+
+The authoritative Backlog.md checkout is the sibling folder `atlas-crm-backlog` on the `backlog` branch. Run Backlog CLI commands from that worktree, not from the code checkout. In PowerShell, from the root of the code checkout, use `Push-Location` and `Pop-Location` so commands run against the backlog worktree and return to the code directory afterward. Use `backlog.cmd` if PowerShell blocks `backlog.ps1`.
+
+```powershell
+Push-Location ..\atlas-crm-backlog
+try {
+    backlog.cmd task list --plain
+} finally {
+    Pop-Location
+}
+```
