@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Habit tracker</title>
+  </head>
+  <body>
+    <main>
+      <h1>Habit tracker</h1>
+      <form id="add-habit">
+        <label for="habit-name">New habit</label>
+        <input id="habit-name" name="name" autocomplete="off">
+        <button type="submit">Add habit</button>
+      </form>
+      <p id="status" role="status"></p>
+      <div id="habits" aria-live="polite">Loading habits…</div>
+    </main>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
